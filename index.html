@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Вручить лично · Personal Delivery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-state="MENU">
+<canvas id="scene" aria-label="Винтерхавн. Почтальон Эмиль на заснеженных крышах"></canvas>
+<div id="paper"></div>
+<button id="audio" aria-label="Звук" title="Звук (M)"><svg viewBox="0 0 32 32"><path d="M4 13h5l7-6v18l-7-6H4z" fill="currentColor"/><path class="waves" d="M20 11q5 5 0 10m4-14q9 9 0 18"/><path class="cross" d="m21 12 8 8m0-8-8 8"/></svg></button>
+<main id="title">
+<div class="post"><svg viewBox="0 0 62 37"><path d="M2 8h13m-10 6h10m-7 6h7M20 5h39v27H20zM20 6l20 15L59 6M20 31l14-14m11 0 14 14"/></svg> VINTERHAVN POSTVERK <i></i> 31 DECEMBER</div>
+<h1>ВРУЧИТЬ<br>ЛИЧНО</h1>
+<div class="rule"><svg viewBox="0 0 40 28"><path d="M1 1h38v26H1zM1 1l19 15L39 1M1 27l14-15m10 0 14 15"/></svg></div>
+<button class="enamel" id="start">МАРШРУТ</button>
+<button id="fresh" hidden>Начать заново</button>
+<button id="endless">НОЧНАЯ СМЕНА<small>Бесконечный забег</small></button>
+<p class="hint"></p><p id="record"></p>
+</main>
+<section id="hud">
+<div class="counter"><span class="parcel"></span><b id="count"></b><small id="combo"></small><div id="ticks"></div></div>
+<div class="stats"><b id="meters"></b><small id="score"></small></div>
+<button id="pause" aria-label="Пауза"><svg viewBox="0 0 32 32"><path stroke-width="5" d="M11 6v20M21 6v20"/></svg></button>
+<div id="phase"></div><div id="touch"></div>
+</section>
+<div id="routeUI" hidden>
+<div id="notice"></div><button id="use" hidden></button>
+<div id="pad"><button data-key="left">←</button><button data-key="right">→</button><button data-key="up">↑</button><button data-key="down">↓</button></div>
+</div>
+<section id="complete" class="note" hidden>
+<div class="office">VINTERHAVN POSTVERK · 31 XII</div><h2>МАРШРУТ ЗАВЕРШЁН</h2>
+<div class="stamp">ДОСТАВЛЕНО</div>
+<div id="completeDetails"></div><p>Просьба поливать два раза в неделю</p>
+<button class="enamel" id="replayRoute">ПРОЙТИ ЕЩЁ РАЗ</button>
+<footer><button id="toEndless">НОЧНАЯ СМЕНА</button><button id="finish">В МЕНЮ</button></footer>
+</section>
+<div id="shade"></div>
+<section id="break" class="note">
+<div class="office">VINTERHAVN POSTVERK</div>
+<h2>ТЕХНИЧЕСКИЙ ПЕРЕРЫВ</h2><p>Получатель временно отсутствует</p>
+<button class="enamel" id="resume">ПРОДОЛЖИТЬ</button>
+<button id="restart">НАЧАТЬ ЗАНОВО</button><button id="leave">В МЕНЮ</button><button id="sound"></button>
+</section>
+<section id="result" class="note">
+<div class="office">VINTERHAVN POSTVERK · GAME OVER</div><h2>АКТ О ДОСТАВКЕ</h2>
+<div class="stamp">ДОСТАВЛЕНО</div>
+<div id="details"></div><p id="quote"></p>
+<button class="enamel" id="retry">ЕЩЁ РАЗ</button>
+<footer><button id="home">В МЕНЮ</button><button id="log">ЖУРНАЛ ДОСТАВОК</button></footer>
+</section>
+<section id="journal" class="note" hidden>
+<div class="office">VINTERHAVN POSTVERK</div><h2>ЖУРНАЛ ДОСТАВОК</h2>
+<div id="rows"></div><p id="audit"></p><div class="seal">Результаты проверены лесничеством</div>
+<button id="back">НАЗАД</button>
+</section>
+<script src="js/config.js"></script>
+<script src="js/audioManifest.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/generator.js"></script>
+<script src="js/game.js"></script>
+<script src="js/environment.js"></script>
+<script src="js/actors.js"></script>
+<script src="js/world.js"></script>
+<script src="js/routeMap.js"></script>
+<script src="js/terminalGame.js"></script>
+<script src="js/routeMode.js"></script>
+<script src="js/routeArt.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/main.js"></script>
+</body></html>
